@@ -1,0 +1,11 @@
+*.log
+*.mp4
+*.sh
+*.jpg
+*.jpeg
+*.png
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
