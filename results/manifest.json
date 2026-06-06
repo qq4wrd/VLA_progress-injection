@@ -1,0 +1,2233 @@
+{
+  "rollouts": 266,
+  "logs": 8,
+  "figures": 13,
+  "ambiguous_rollouts": 0,
+  "collision_resolved_rollouts": 0,
+  "rollout_entries": [
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=1--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep001_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 1,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep010_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 10,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=11--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep011_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 11,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=12--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep012_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 12,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=13--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep013_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 13,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=14--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep014_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 14,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=15--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep015_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 15,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=16--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep016_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 16,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=17--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep017_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 17,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=18--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep018_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 18,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=19--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep019_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 19,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep002_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 2,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=20--success=False--task=lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep020_success-False_lift_the_bottle_and_put_it_down_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 20,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep021_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 21,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep022_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 22,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep023_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 23,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep024_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 24,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep025_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 25,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep026_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 26,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=27--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep027_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 27,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=28--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep028_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 28,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=3--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep003_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 3,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep030_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 30,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=31--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep031_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 31,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=32--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep032_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 32,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=33--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep033_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 33,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=34--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep034_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 34,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=35--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep035_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 35,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=36--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep036_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 36,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=37--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep037_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 37,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=38--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep038_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 38,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=39--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep039_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 39,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep004_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 4,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=40--success=False--task=pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "dest": "rollouts/baseline/ep040_success-False_pick_up_the_bottle_and_put_it_down_the_plate_3_tim.mp4",
+      "condition": "baseline",
+      "episode": 40,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=41--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep041_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 41,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=42--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep042_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 42,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=43--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep043_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 43,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=44--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep044_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 44,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=45--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep045_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 45,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=46--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep046_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 46,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=47--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep047_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 47,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=48--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep048_success-True_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 48,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=49--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep049_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 49,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=5--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep005_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 5,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=50--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/baseline/ep050_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "baseline",
+      "episode": 50,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=51--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep051_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 51,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=52--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep052_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 52,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=53--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep053_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 53,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=54--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep054_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 54,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=55--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep055_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 55,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=56--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep056_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 56,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=57--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep057_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 57,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=58--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep058_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 58,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=59--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep059_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 59,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep006_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 6,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=60--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/baseline/ep060_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "baseline",
+      "episode": 60,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=7--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep007_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 7,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep008_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 8,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-00_41_03--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/baseline/ep009_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "baseline",
+      "episode": 9,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=1--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep001_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 1,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep010_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 10,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=11--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep011_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 11,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=12--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep012_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 12,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=13--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep013_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 13,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=14--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep014_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 14,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=15--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep015_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 15,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=16--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep016_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 16,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=17--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep017_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 17,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=18--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep018_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 18,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=19--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep019_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 19,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep002_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 2,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=20--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_next/ep020_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 20,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep021_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 21,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep022_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 22,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep023_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 23,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep024_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 24,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep025_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 25,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep026_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 26,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=27--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep027_success-True_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 27,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=28--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep028_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 28,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=3--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep003_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 3,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_next/ep030_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_next",
+      "episode": 30,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=31--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep031_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 31,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=32--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep032_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 32,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=33--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep033_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 33,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=34--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep034_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 34,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=35--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep035_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 35,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=36--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep036_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 36,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=37--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep037_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 37,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=38--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep038_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 38,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=39--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep039_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 39,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep004_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 4,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=40--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_next/ep040_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_next",
+      "episode": 40,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=5--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep005_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 5,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep006_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 6,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=7--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep007_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 7,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep008_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 8,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-10_47_56--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_next/ep009_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_next",
+      "episode": 9,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=1--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep001_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 1,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep010_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 10,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=11--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep011_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 11,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=12--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep012_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 12,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=13--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep013_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 13,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=14--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep014_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 14,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=15--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep015_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 15,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=16--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep016_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 16,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=17--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep017_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 17,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=18--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep018_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 18,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=19--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep019_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 19,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep002_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 2,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=20--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep020_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 20,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep021_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 21,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep022_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 22,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep023_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 23,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep024_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 24,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep025_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 25,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep026_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 26,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=27--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep027_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 27,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=28--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep028_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 28,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=3--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep003_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 3,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_narrow/ep030_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_narrow",
+      "episode": 30,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=31--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep031_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 31,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=32--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep032_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 32,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=33--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep033_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 33,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=34--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep034_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 34,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=35--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep035_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 35,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=36--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep036_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 36,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=37--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep037_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 37,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=38--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep038_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 38,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=39--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep039_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 39,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep004_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 4,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=40--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_narrow/ep040_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_narrow",
+      "episode": 40,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=5--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep005_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 5,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep006_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 6,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=7--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep007_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 7,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep008_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 8,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-12_00_58--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_narrow/ep009_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_narrow",
+      "episode": 9,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=1--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep001_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 1,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep010_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 10,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=11--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep011_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 11,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=12--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep012_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 12,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=13--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep013_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 13,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=14--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep014_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 14,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=15--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep015_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 15,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=16--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep016_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 16,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=17--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep017_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 17,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=18--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep018_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 18,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=19--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep019_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 19,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep002_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 2,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=20--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append/ep020_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 20,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep021_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 21,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep022_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 22,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep023_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 23,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep024_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 24,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep025_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 25,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep026_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 26,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=27--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep027_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 27,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=28--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep028_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 28,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=3--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep003_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 3,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append/ep030_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append",
+      "episode": 30,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=31--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep031_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 31,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=32--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep032_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 32,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=33--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep033_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 33,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=34--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep034_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 34,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=35--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep035_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 35,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=36--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep036_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 36,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=37--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep037_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 37,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=38--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep038_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 38,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=39--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep039_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 39,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep004_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 4,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=40--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append/ep040_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append",
+      "episode": 40,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=5--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep005_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 5,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep006_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 6,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=7--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep007_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 7,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep008_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 8,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-13_12_14--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append/ep009_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append",
+      "episode": 9,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=1--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep001_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 1,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep010_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 10,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=11--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep011_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 11,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=12--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep012_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 12,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=13--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep013_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 13,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=14--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep014_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 14,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=15--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep015_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 15,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=16--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep016_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 16,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=17--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep017_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 17,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=18--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep018_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 18,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=19--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep019_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 19,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep002_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 2,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=20--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep020_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 20,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep021_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 21,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep022_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 22,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep023_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 23,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep024_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 24,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep025_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 25,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep026_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 26,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=27--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep027_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 27,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=28--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep028_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 28,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=3--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep003_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 3,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_append_v2/ep030_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 30,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=31--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep031_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 31,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=32--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep032_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 32,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=33--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep033_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 33,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=34--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep034_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 34,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=35--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep035_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 35,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=36--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep036_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 36,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=37--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep037_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 37,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=38--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep038_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 38,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=39--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep039_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 39,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep004_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 4,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=40--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/oracle_append_v2/ep040_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 40,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=5--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep005_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 5,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep006_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 6,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=7--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep007_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 7,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep008_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 8,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/oracle_append_v2/ep009_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "oracle_append_v2",
+      "episode": 9,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=1--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep001_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 1,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep010_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 10,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=11--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep011_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 11,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=12--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep012_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 12,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=13--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep013_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 13,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=14--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep014_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 14,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=15--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep015_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 15,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=16--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep016_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 16,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=17--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep017_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 17,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=18--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep018_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 18,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=19--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep019_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 19,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep002_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 2,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=20--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep020_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 20,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep021_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 21,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=22--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep022_success-True_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 22,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep023_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 23,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep024_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 24,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep025_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 25,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep026_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 26,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=27--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep027_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 27,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=28--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep028_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 28,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=3--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep003_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 3,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep030_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 30,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=31--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep031_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 31,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=32--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep032_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 32,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=33--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep033_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 33,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=34--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep034_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 34,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=35--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep035_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 35,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=36--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep036_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 36,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=37--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep037_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 37,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=38--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep038_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 38,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=39--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep039_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 39,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep004_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 4,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=40--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep040_success-False_pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 40,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=5--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep005_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 5,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep006_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 6,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=7--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep007_success-True_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 7,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep008_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 8,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_30--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "dest": "rollouts/vlm_narrow_v1/ep009_success-False_pick_up_the_bowl_and_place_it_back_on_the_plate.mp4",
+      "condition": "vlm_narrow_v1",
+      "episode": 9,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_31--openvla_oft--episode=12--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/oracle_at5/ep012_success-False_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "oracle_at5",
+      "episode": 12,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_31--openvla_oft--episode=12--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v3/ep012_success-True_lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4",
+      "condition": "vlm_narrow_v3",
+      "episode": 12,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_31--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_at5/ep022_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_at5",
+      "episode": 22,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_31--openvla_oft--episode=22--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v3/ep022_success-True_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v3",
+      "episode": 22,
+      "success": "True",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_31--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/vlm_narrow_v3/ep029_success-False_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "vlm_narrow_v3",
+      "episode": 29,
+      "success": "False",
+      "resolution": "log_unique"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/rollouts/2026_06_05/2026_06_05-21_35_31--openvla_oft--episode=29--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "dest": "rollouts/oracle_at5/ep029_success-True_lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4",
+      "condition": "oracle_at5",
+      "episode": 29,
+      "success": "True",
+      "resolution": "log_unique"
+    }
+  ],
+  "log_entries": [
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-00_41_03--overnight_baseline.txt",
+      "dest": "logs/baseline.txt",
+      "condition": "baseline"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-10_47_56--oracle_next.txt",
+      "dest": "logs/oracle_next.txt",
+      "condition": "oracle_next"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-12_00_58--oracle_narrow.txt",
+      "dest": "logs/oracle_narrow.txt",
+      "condition": "oracle_narrow"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-13_12_14--oracle_append.txt",
+      "dest": "logs/oracle_append.txt",
+      "condition": "oracle_append"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-14_57_34--oracle_append_v2.txt",
+      "dest": "logs/oracle_append_v2.txt",
+      "condition": "oracle_append_v2"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-21_35_30--vlm_narrow_v1.txt",
+      "dest": "logs/vlm_narrow_v1.txt",
+      "condition": "vlm_narrow_v1"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-21_35_31--oracle_narrow_at5.txt",
+      "dest": "logs/oracle_at5.txt",
+      "condition": "oracle_at5"
+    },
+    {
+      "src": "/mnt/sdf/handsomemin/lilo/openvla-oft/experiments/logs/EVAL-libero_mem-openvla-2026_06_05-21_35_31--vlm_narrow_v3.txt",
+      "dest": "logs/vlm_narrow_v3.txt",
+      "condition": "vlm_narrow_v3"
+    }
+  ],
+  "figure_entries": [
+    {
+      "src": "/home/handsomemin/ep27_frame_0.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_frame_0000.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_frame_334.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_frame_0334.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_frame_668.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_frame_0668.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_frame_1002.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_frame_1002.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_frame_1335.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_frame_1335.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_0_f56.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_00_f56.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_1_f55.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_01_f55.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_2_f61.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_02_f61.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_3_f63.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_03_f63.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_4_f62.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_04_f62.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_5_f904.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_05_f904.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_6_f54.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_06_f54.jpg"
+    },
+    {
+      "src": "/home/handsomemin/ep27_spike_7_f60.jpg",
+      "dest": "figures/sim_visual_mismatch/oracle_next_ep27_spike_07_f60.jpg"
+    }
+  ]
+}

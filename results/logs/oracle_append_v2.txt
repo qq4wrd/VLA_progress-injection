@@ -1,0 +1,511 @@
+Task suite: libero_mem
+Running task subset: [0, 2, 4, 5]
+Using default initial states
+Cleaned task description: '1 pick up the bowl and place it back on the plate' -> 'pick up the bowl and place it back on the plate'
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 1...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=425 nonlive_time=1075 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=1--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 1
+# successes: 0 (0.0%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 2...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=1486 nonlive_time=14 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=2--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 2
+# successes: 0 (0.0%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 3...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=True satisfied=1/1 live_time=0 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=3--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: True
+Progress: 1.0000
+# episodes completed so far: 3
+# successes: 1 (33.3%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 4...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=4--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 4
+# successes: 1 (25.0%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 5...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=True satisfied=1/1 live_time=0 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=5--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: True
+Progress: 1.0000
+# episodes completed so far: 5
+# successes: 2 (40.0%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 6...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=1485 nonlive_time=15 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=6--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 6
+# successes: 2 (33.3%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 7...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=True satisfied=1/1 live_time=0 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=7--success=True--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: True
+Progress: 1.0000
+# episodes completed so far: 7
+# successes: 3 (42.9%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 8...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=1498 nonlive_time=2 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=8--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 8
+# successes: 3 (37.5%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 9...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=1490 nonlive_time=10 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=9--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 9
+# successes: 3 (33.3%)
+
+Task: pick up the bowl and place it back on the plate
+Starting episode 10...
+[ProgressPrompt] step=10 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=18 mode=append done=0/1 prompt='put the black bowl on the plate'
+[ProgressPrompt] step=26 mode=append done=0/1 prompt='put the black bowl on the plate'
+[SeqDiag] success=False satisfied=0/1 live_time=1489 nonlive_time=11 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=10--success=False--task=pick_up_the_bowl_and_place_it_back_on_the_plate.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 10
+# successes: 3 (30.0%)
+Current task success rate: 0.3
+Current task avg progress: 0.3000
+Current total success rate: 0.3
+Current total avg progress: 0.3000
+Using default initial states
+Cleaned task description: '3 lift the bowl and place it back on the plate 3 times' -> 'lift the bowl and place it back on the plate 3 times'
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 1...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=0/3 live_time=0 nonlive_time=1500 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=11--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 11
+# successes: 3 (27.3%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 2...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=True satisfied=3/3 live_time=0 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=12--success=True--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: True
+Progress: 1.0000
+# episodes completed so far: 12
+# successes: 4 (33.3%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 3...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=0/3 live_time=85 nonlive_time=1415 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=13--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 13
+# successes: 4 (30.8%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 4...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=0/3 live_time=1495 nonlive_time=5 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=14--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 14
+# successes: 4 (28.6%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 5...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=0/3 live_time=0 nonlive_time=1500 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=15--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 15
+# successes: 4 (26.7%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 6...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=0/3 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=16--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 16
+# successes: 4 (25.0%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 7...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=2/3 live_time=39 nonlive_time=530 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=17--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.6667
+# episodes completed so far: 17
+# successes: 4 (23.5%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 8...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=2/3 live_time=103 nonlive_time=14 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=18--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.6667
+# episodes completed so far: 18
+# successes: 4 (22.2%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 9...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=2/3 live_time=61 nonlive_time=1015 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=19--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.6667
+# episodes completed so far: 19
+# successes: 4 (21.1%)
+
+Task: lift the bowl and place it back on the plate 3 times
+Starting episode 10...
+[ProgressPrompt] step=10 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=18 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[ProgressPrompt] step=26 mode=append done=0/3 prompt='put the black bowl on the plate (repeat 3 times)'
+[SeqDiag] success=False satisfied=0/3 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=20--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_3_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 20
+# successes: 4 (20.0%)
+Current task success rate: 0.1
+Current task avg progress: 0.3000
+Current total success rate: 0.2
+Current total avg progress: 0.3000
+Using default initial states
+Cleaned task description: '5 lift the bowl and place it back on the plate 5 times' -> 'lift the bowl and place it back on the plate 5 times'
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 1...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=0/5 live_time=0 nonlive_time=1500 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=21--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 21
+# successes: 4 (19.0%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 2...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=1/5 live_time=3 nonlive_time=913 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=22--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.2000
+# episodes completed so far: 22
+# successes: 4 (18.2%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 3...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=0/5 live_time=81 nonlive_time=1419 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=23--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 23
+# successes: 4 (17.4%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 4...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=0/5 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=24--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 24
+# successes: 4 (16.7%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 5...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=0/5 live_time=0 nonlive_time=1500 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=25--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 25
+# successes: 4 (16.0%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 6...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=0/5 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=26--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 26
+# successes: 4 (15.4%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 7...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=1/5 live_time=99 nonlive_time=139 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=27--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.2000
+# episodes completed so far: 27
+# successes: 4 (14.8%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 8...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=2/5 live_time=1 nonlive_time=645 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=28--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.4000
+# episodes completed so far: 28
+# successes: 4 (14.3%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 9...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=1/5 live_time=236 nonlive_time=1117 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=29--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.2000
+# episodes completed so far: 29
+# successes: 4 (13.8%)
+
+Task: lift the bowl and place it back on the plate 5 times
+Starting episode 10...
+[ProgressPrompt] step=10 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=18 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[ProgressPrompt] step=26 mode=append done=0/5 prompt='put the black bowl on the plate (repeat 5 times)'
+[SeqDiag] success=False satisfied=0/5 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=30--success=False--task=lift_the_bowl_and_place_it_back_on_the_plate_5_tim.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 30
+# successes: 4 (13.3%)
+Current task success rate: 0.0
+Current task avg progress: 0.1000
+Current total success rate: 0.13333333333333333
+Current total avg progress: 0.2333
+Using default initial states
+Cleaned task description: '6 pick up the bowl and place it on the plate 7 times' -> 'pick up the bowl and place it on the plate 7 times'
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 1...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=0 nonlive_time=1500 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=31--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 31
+# successes: 4 (12.9%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 2...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=1485 nonlive_time=15 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=32--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 32
+# successes: 4 (12.5%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 3...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=82 nonlive_time=1418 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=33--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 33
+# successes: 4 (12.1%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 4...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=34--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 34
+# successes: 4 (11.8%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 5...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=0 nonlive_time=1500 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=35--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 35
+# successes: 4 (11.4%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 6...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=36--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 36
+# successes: 4 (11.1%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 7...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=5/7 live_time=46 nonlive_time=106 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=37--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.7143
+# episodes completed so far: 37
+# successes: 4 (10.8%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 8...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=1/7 live_time=370 nonlive_time=1001 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=38--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.1429
+# episodes completed so far: 38
+# successes: 4 (10.5%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 9...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=2/7 live_time=68 nonlive_time=2 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=39--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.2857
+# episodes completed so far: 39
+# successes: 4 (10.3%)
+
+Task: pick up the bowl and place it on the plate 7 times
+Starting episode 10...
+[ProgressPrompt] step=10 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=18 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[ProgressPrompt] step=26 mode=append done=0/7 prompt='put the black bowl on the plate (repeat 7 times)'
+[SeqDiag] success=False satisfied=0/7 live_time=1500 nonlive_time=0 overshot=False
+Saved rollout MP4 at path ./rollouts/2026_06_05/2026_06_05-14_57_34--openvla_oft--episode=40--success=False--task=pick_up_the_bowl_and_place_it_on_the_plate_7_times.mp4
+Success: False
+Progress: 0.0000
+# episodes completed so far: 40
+# successes: 4 (10.0%)
+Current task success rate: 0.0
+Current task avg progress: 0.1143
+Current total success rate: 0.1
+Current total avg progress: 0.2036
+Final results:
+Total episodes: 40
+Total successes: 4
+Overall success rate: 0.1000 (10.0%)
+Overall avg progress: 0.2036 (20.4%)
