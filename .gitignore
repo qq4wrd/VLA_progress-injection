@@ -1,9 +1,12 @@
 *.log
+!results/logs/**
 *.mp4
+!results/rollouts/**
 *.sh
 *.jpg
 *.jpeg
 *.png
+!results/figures/**
 __pycache__/
 *.pyc
 .env
